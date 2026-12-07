@@ -1,0 +1,6 @@
+{
+  "name": "MarketMate AI",
+  "description": "Smart marketing assistant for independent businesses featuring AI content generation, campaign planning, margin-safe offers, customer segmentation, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

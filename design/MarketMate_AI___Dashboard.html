@@ -1,0 +1,1148 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketMate AI — Smart Marketing Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="91ec347789d61cf0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'mint-accent': '#34D399',
+        'on-mint-accent': '#002117',
+        'mint-tint': '#DDF7EA',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'info': '#0284C7',
+        'on-info': '#131313',
+        'light-primary': '#003527',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#064E3B',
+        'light-on-primary-container': '#BEFEE3',
+        'light-secondary': '#4C6359',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE6D9',
+        'light-on-secondary-container': '#1F352C',
+        'light-tertiary': '#4F1F19',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6B342D',
+        'light-on-tertiary-container': '#FFDAD5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF6',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF6',
+        'light-surface-dim': '#D8DBD7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F1',
+        'light-surface-container': '#ECEEEB',
+        'light-surface-container-high': '#E7E9E5',
+        'light-surface-container-highest': '#E1E3E0',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DBE5DE',
+        'light-on-surface-variant': '#404944',
+        'light-outline': '#707974',
+        'light-outline-variant': '#BFC9C3',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#EFF1EE',
+        'light-inverse-primary': '#95D3BA',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#95D3BA',
+        'dark-on-primary': '#003829',
+        'dark-primary-container': '#064E3B',
+        'dark-on-primary-container': '#BEFEE3',
+        'dark-secondary': '#B3CCC0',
+        'dark-on-secondary': '#1F352C',
+        'dark-secondary-container': '#374E44',
+        'dark-on-secondary-container': '#DDF7EA',
+        'dark-tertiary': '#FFB4A9',
+        'dark-on-tertiary': '#53211B',
+        'dark-tertiary-container': '#6B342D',
+        'dark-on-tertiary-container': '#FFDAD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E1E3E0',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201E',
+        'dark-surface-container-high': '#272B29',
+        'dark-surface-container-highest': '#323533',
+        'dark-on-surface': '#E1E3E0',
+        'dark-surface-variant': '#404944',
+        'dark-on-surface-variant': '#BFC9C3',
+        'dark-outline': '#89938D',
+        'dark-outline-variant': '#404944',
+        'dark-inverse-surface': '#E1E3E0',
+        'dark-inverse-on-surface': '#2E312F',
+        'dark-inverse-primary': '#2B6954',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Drawer Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-scrim/40 z-30 hidden lg:hidden" onclick="toggleSidebar(false)"></div>
+
+    <!-- Persistent Left Sidebar -->
+    <aside id="app-sidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-[260px] shrink-0 min-h-screen bg-light-primary text-light-on-primary flex flex-col justify-between p-gutter-md transform -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter ease-surface-enter">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between px-2 pt-1">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded bg-mint-accent text-on-mint-accent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">campaign</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">MarketMate AI</span>
+              <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Small Business Suite</span>
+            </div>
+          </div>
+          <button type="button" class="lg:hidden p-1.5 rounded text-light-on-primary-container hover:bg-light-primary-container" aria-label="Close navigation" onclick="toggleSidebar(false)">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Main navigation" class="flex flex-col gap-1">
+          <button type="button" data-nav="dashboard" onclick="switchView(&#39;dashboard&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left bg-light-primary-container text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Dashboard</span>
+          </button>
+          <button type="button" data-nav="profile" onclick="switchView(&#39;profile&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Business Profile</span>
+          </button>
+          <button type="button" data-nav="products" onclick="switchView(&#39;products&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Products &amp; Services</span>
+          </button>
+          <button type="button" data-nav="content-studio" onclick="switchView(&#39;content-studio&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">AI Content Studio</span>
+          </button>
+          <button type="button" data-nav="campaign-planner" onclick="switchView(&#39;campaign-planner&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_note</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Campaign Planner</span>
+          </button>
+          <button type="button" data-nav="segmentation" onclick="switchView(&#39;segmentation&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Customer Segmentation</span>
+          </button>
+          <button type="button" data-nav="offers" onclick="switchView(&#39;offers&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_offer</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Offer Generator</span>
+          </button>
+          <button type="button" data-nav="analytics" onclick="switchView(&#39;analytics&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">monitoring</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Marketing Analytics</span>
+          </button>
+          <button type="button" data-nav="recommendations" onclick="switchView(&#39;recommendations&#39;)" class="nav-btn w-full flex items-center justify-between px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lightbulb</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">AI Recommendations</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-mint-accent text-on-mint-accent font-label tabular-nums">
+              <span data-design-text-token="label-sm">3</span>
+            </span>
+          </button>
+          <button type="button" data-nav="settings" onclick="switchView(&#39;settings&#39;)" class="nav-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container/60 hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Settings &amp; Plans</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer / Logout -->
+      <div class="pt-gutter-md border-t border-light-on-primary-container/20 flex flex-col gap-gutter-sm">
+        <div class="px-3 py-2 rounded bg-light-primary-container/80 flex items-center justify-between gap-2">
+          <div class="flex flex-col">
+            <span class="font-label text-label-md text-light-on-primary" data-design-text-token="label-md">Starter Plan</span>
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">AI Demo Mode</span>
+          </div>
+          <span class="w-2.5 h-2.5 rounded-full bg-mint-accent" aria-hidden="true"></span>
+        </div>
+        <button type="button" onclick="handleLogout()" class="w-full flex items-center gap-3 px-3 py-2.5 rounded text-left text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top App Bar -->
+      <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-gutter-md lg:px-gutter-lg py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-3">
+          <button type="button" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low" aria-label="Open navigation" onclick="toggleSidebar(true)">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+          <div>
+            <h1 id="header-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dashboard Overview</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">GreenLeaf Coffee &amp; Bakery · Austin, TX</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-mint-tint text-light-primary font-label">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">science</span>
+            <span data-design-text-token="label-sm">Demo Mode · Simulated Metrics</span>
+          </span>
+          <button type="button" onclick="switchView(&#39;content-studio&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md">New AI Post</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Toast Notification -->
+      <div id="toast-banner" class="hidden fixed bottom-6 right-6 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-3 rounded-md shadow-lg flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[18px] text-mint-accent" aria-hidden="true">check_circle</span>
+        <span id="toast-message" class="font-body text-body-md" data-design-text-token="body-md">Action completed.</span>
+      </div>
+
+      <!-- Main Content Container -->
+      <main class="flex-1 p-gutter-md lg:p-gutter-lg max-w-[1360px] w-full mx-auto">
+
+        <!-- VIEW 1: DASHBOARD OVERVIEW -->
+        <section id="view-dashboard" class="view-panel flex flex-col gap-gutter-lg">
+          <!-- Welcome Banner -->
+          <div class="bg-light-primary text-light-on-primary rounded-lg p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1.5 max-w-prose">
+              <span class="font-label text-label-sm text-mint-accent uppercase tracking-wider" data-design-text-token="label-sm">Personal AI Marketing Assistant</span>
+              <h2 class="font-headline text-headline-md text-light-on-primary text-balance" data-design-text-token="headline-md">Welcome back, GreenLeaf Coffee &amp; Bakery</h2>
+              <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">Your weekend seasonal promotions are projected to reach 14% more local customers. Review AI suggestions or launch a new campaign below.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+              <button type="button" onclick="switchView(&#39;campaign-planner&#39;)" class="px-gutter-md py-2.5 rounded bg-mint-accent text-on-mint-accent font-label hover:opacity-90 transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg">Plan Campaign</span>
+              </button>
+              <button type="button" onclick="switchView(&#39;offers&#39;)" class="px-gutter-md py-2.5 rounded bg-light-primary-container text-light-on-primary border border-light-on-primary-container/30 font-label hover:opacity-90 transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg">Create Offer</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI Cards Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-lg">Total Campaigns</h3>
+                <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">campaign</span>
+              </header>
+              <div>
+                <p id="kpi-total-campaigns" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">6</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1 text-balance" data-design-text-token="body-sm">Instagram, WhatsApp &amp; FB</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-lg">Active Campaigns</h3>
+                <span class="px-2 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Live</span>
+              </header>
+              <div>
+                <p id="kpi-active-campaigns" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">3</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">Running this week</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-lg">Total Reach</h3>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Simulated</span>
+              </header>
+              <div>
+                <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">48,920</p>
+                <p class="font-body text-body-sm text-light-primary mt-1" data-design-text-token="body-sm">+14.2% vs. prior 30 days</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-lg">Engagement</h3>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Simulated</span>
+              </header>
+              <div>
+                <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">4.8%</p>
+                <p class="font-body text-body-sm text-light-primary mt-1" data-design-text-token="body-sm">2,348 clicks &amp; replies</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Charts Row -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md">
+            <div class="lg:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Weekly Reach &amp; Engagement</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Simulated 7-day performance across active channels</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0 whitespace-nowrap" data-design-text-token="label-sm">Simulated</span>
+              </div>
+              <div class="h-[260px] relative">
+                <canvas id="dashboardPerfChart"></canvas>
+              </div>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Customer Segments</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sample audience distribution</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0 whitespace-nowrap" data-design-text-token="label-sm">Sample Data</span>
+              </div>
+              <div class="h-[260px] relative flex items-center justify-center">
+                <canvas id="dashboardSegmentChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Campaigns + Latest AI Recommendations -->
+          <div class="grid grid-cols-1 xl:grid-cols-3 gap-gutter-md">
+            <!-- Recent Campaigns Table -->
+            <div class="xl:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Recent Campaigns</h3>
+                <button type="button" onclick="switchView(&#39;campaign-planner&#39;)" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">View &amp; Plan All</button>
+              </div>
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant/60 bg-light-surface-container-low">
+                      <th scope="col" class="px-gutter-md py-3 font-label text-light-on-surface-variant"><span class="font-label text-label-md" data-design-text-token="label-md">Campaign</span></th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-light-on-surface-variant"><span class="font-label text-label-md" data-design-text-token="label-md">Platform</span></th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-light-on-surface-variant"><span class="font-label text-label-md" data-design-text-token="label-md">Status</span></th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-light-on-surface-variant text-right whitespace-nowrap"><span class="font-label text-label-md" data-design-text-token="label-md">Est. Reach</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="recent-campaigns-tbody" class="divide-y divide-light-outline-variant/40">
+                    <tr>
+                      <td class="px-gutter-md py-3 text-light-on-surface"><span class="font-body text-body-md" data-design-text-token="body-md">Weekend Iced Matcha Promo</span></td>
+                      <td class="px-gutter-md py-3 text-light-on-surface-variant"><span class="font-body text-body-md" data-design-text-token="body-md">Instagram</span></td>
+                      <td class="px-gutter-md py-3"><span class="px-2.5 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">Active</span></td>
+                      <td class="px-gutter-md py-3 text-right tabular-nums text-light-on-surface"><span class="font-body text-body-md" data-design-text-token="body-md">12,450</span></td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-3 text-light-on-surface"><span class="font-body text-body-md" data-design-text-token="body-md">Morning Croissant Combo</span></td>
+                      <td class="px-gutter-md py-3 text-light-on-surface-variant"><span class="font-body text-body-md" data-design-text-token="body-md">WhatsApp</span></td>
+                      <td class="px-gutter-md py-3"><span class="px-2.5 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">Active</span></td>
+                      <td class="px-gutter-md py-3 text-right tabular-nums text-light-on-surface"><span class="font-body text-body-md" data-design-text-token="body-md">4,820</span></td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-3 text-light-on-surface"><span class="font-body text-body-md" data-design-text-token="body-md">Neighborhood Roastery Launch</span></td>
+                      <td class="px-gutter-md py-3 text-light-on-surface-variant"><span class="font-body text-body-md" data-design-text-token="body-md">Facebook</span></td>
+                      <td class="px-gutter-md py-3"><span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-sm">Completed</span></td>
+                      <td class="px-gutter-md py-3 text-right tabular-nums text-light-on-surface"><span class="font-body text-body-md" data-design-text-token="body-md">18,900</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Latest AI Recommendations -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Latest AI Suggestions</h3>
+                <button type="button" onclick="switchView(&#39;recommendations&#39;)" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">All (3)</button>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Weekend Reels at 4 PM</span>
+                    <span class="px-2 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm shrink-0">High</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Afternoon coffee posts earn 2.4x higher local saves on Fridays.</p>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant/50 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-lg text-light-on-surface whitespace-nowrap" data-design-text-token="label-lg">Pastry Combo Bundle</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-sm shrink-0">Medium</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Protects 38% margin while lifting average order value.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: AI CONTENT STUDIO -->
+        <section id="view-content-studio" class="view-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">AI Content Generation Studio</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Generate editable social captions, ad copy, hashtags, and seasonal promos tailored to your business.</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-mint-tint text-light-primary font-label text-label-sm self-start" data-design-text-token="label-sm">Demo Mode · Instant Templates</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <!-- Form Panel -->
+            <form onsubmit="generateAIContent(event)" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Product or Service Name</span>
+                <input id="cs-product" type="text" required value="Cold Brew Caramel Latte" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Product Description</span>
+                <textarea id="cs-desc" rows="2" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">Slow-steeped 18-hour organic espresso topped with house-made salted caramel cold foam.</textarea>
+              </label>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Price ($)</span>
+                  <input id="cs-price" type="text" value="$5.50" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Platform</span>
+                  <select id="cs-platform" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>Instagram</option>
+                    <option>Facebook</option>
+                    <option>WhatsApp</option>
+                    <option>Google Business</option>
+                  </select>
+                </label>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Content Type</span>
+                  <select id="cs-type" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>Social Media Caption</option>
+                    <option>Promotional Advertisement</option>
+                    <option>Marketing Headline</option>
+                    <option>Festival / Seasonal Promo</option>
+                    <option>Short WhatsApp Message</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred Tone</span>
+                  <select id="cs-tone" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>Warm &amp; Inviting</option>
+                    <option>Urgent &amp; Promotional</option>
+                    <option>Playful &amp; Casual</option>
+                    <option>Professional</option>
+                  </select>
+                </label>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Target Audience</span>
+                  <input id="cs-audience" type="text" value="Local remote workers &amp; students" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Language</span>
+                  <select id="cs-lang" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>English</option>
+                    <option>Spanish</option>
+                    <option>Hindi</option>
+                    <option>French</option>
+                  </select>
+                </label>
+              </div>
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-lg">Generate Content</span>
+              </button>
+            </form>
+
+            <!-- Output Panel -->
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Editable AI Output</h3>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="generateAIContent(null)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+                    <span>Regenerate</span>
+                  </button>
+                  <button type="button" onclick="copyGeneratedContent()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                    <span>Copy</span>
+                  </button>
+                  <button type="button" onclick="saveGeneratedContent()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">bookmark_add</span>
+                    <span>Save Content</span>
+                  </button>
+                </div>
+              </div>
+              <textarea id="cs-output" rows="9" class="w-full p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">Beat the afternoon slump with our Cold Brew Caramel Latte ($5.50) — slow-steeped 18-hour organic espresso topped with house-made salted caramel cold foam.
+
+Perfect for Austin remote workers &amp; students needing a smooth afternoon lift. Stop by GreenLeaf Coffee &amp; Bakery before 4 PM today!
+
+#AustinCoffee #ColdBrewSeason #GreenLeafBakery #LocalCafe #CaramelLatte</textarea>
+              <div class="pt-gutter-sm border-t border-light-outline-variant/40">
+                <h4 class="font-label text-label-md text-light-on-surface-variant mb-2" data-design-text-token="label-md">Saved Content Library</h4>
+                <ul id="saved-content-list" class="flex flex-col gap-2 text-body-sm text-light-on-surface-variant">
+                  <li class="p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant/40 flex items-center justify-between gap-2">
+                    <span><strong>Instagram ·</strong> Weekend Iced Matcha Promo Caption</span>
+                    <span class="font-mono text-mono-md text-light-primary">Saved</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: AI CAMPAIGN PLANNER -->
+        <section id="view-campaign-planner" class="view-panel hidden flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">AI Marketing Campaign Planner</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Build a structured campaign plan with budget allocation and estimated performance indicators.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <form onsubmit="generateCampaignPlan(event)" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Product or Service</span>
+                <input id="cp-product" type="text" required value="Artisan Sourdough &amp; Espresso Box" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+              </label>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Campaign Objective</span>
+                  <select id="cp-objective" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+                    <option>Increase Sales</option>
+                    <option>Attract New Customers</option>
+                    <option>Increase Brand Awareness</option>
+                    <option>Promote Seasonal Offers</option>
+                    <option>Promote New Products</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Platform</span>
+                  <select id="cp-platform" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+                    <option>Instagram</option>
+                    <option>Facebook</option>
+                    <option>WhatsApp</option>
+                  </select>
+                </label>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Budget ($)</span>
+                  <input id="cp-budget" type="number" min="20" value="150" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md tabular-nums">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Duration</span>
+                  <select id="cp-duration" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+                    <option>7 Days</option>
+                    <option>14 Days</option>
+                    <option>30 Days</option>
+                  </select>
+                </label>
+              </div>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Target Audience &amp; Location</span>
+                <input id="cp-audience" type="text" value="Families &amp; office teams within 5 miles of South Austin" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+              </label>
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-lg">Generate Campaign Plan</span>
+              </button>
+            </form>
+
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">AI Recommended Plan</span>
+                  <h3 id="cp-result-name" class="font-headline text-title-lg text-light-on-surface mt-1" data-design-text-token="title-lg">South Austin Morning Box Push</h3>
+                </div>
+                <button type="button" onclick="saveCampaignPlan()" class="inline-flex items-center gap-1.5 px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">save</span>
+                  <span>Save Campaign</span>
+                </button>
+              </div>
+              <p id="cp-result-strategy" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Run geo-targeted Instagram Reels &amp; Stories within 5 miles of Austin featuring fresh morning bake visuals, paired with a pre-order link for local office teams.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant/40">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Suggested Budget Split</span>
+                  <p id="cp-result-budget" class="font-body text-body-md text-light-on-surface font-medium mt-1">65% Reels Ads · 35% Local Boost</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant/40">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Est. Reach (Not Guaranteed)</span>
+                  <p id="cp-result-reach" class="font-headline text-title-md text-light-primary tabular-nums mt-1">6,500 – 9,200</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant/40">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Est. Conversions</span>
+                  <p id="cp-result-conv" class="font-headline text-title-md text-light-primary tabular-nums mt-1">85 – 130 orders</p>
+                </div>
+              </div>
+              <div class="p-3 rounded bg-mint-tint/60 border border-light-outline-variant/40 text-body-sm text-light-on-surface">
+                <strong>Note:</strong> Predicted reach and conversions are estimates based on typical local retail benchmarks, not guaranteed outcomes.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: CUSTOMER SEGMENTATION -->
+        <section id="view-segmentation" class="view-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Customer Segmentation Dashboard</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Identify high-potential customer groups using your business profile and sample behavioral cohorts.</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Sample Customer Data · Not Live CRM Identities</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-md">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Frequent Buyers</h3>
+                <span class="px-2 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm tabular-nums">28%</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Visit 3+ times weekly for morning espresso.</p>
+              <p class="font-body text-body-sm text-light-on-surface mt-1"><strong>Strategy:</strong> WhatsApp VIP early access &amp; punch-card loyalty rewards.</p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Local Customers</h3>
+                <span class="px-2 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm tabular-nums">24%</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Live or work within 3 miles of the storefront.</p>
+              <p class="font-body text-body-sm text-light-on-surface mt-1"><strong>Strategy:</strong> Geo-fenced Instagram Stories &amp; neighborhood flyers.</p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Price-Sensitive Customers</h3>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm tabular-nums">18%</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Respond strongly to happy-hour bundles &amp; seasonal discounts.</p>
+              <p class="font-body text-body-sm text-light-on-surface mt-1"><strong>Strategy:</strong> Afternoon pastry + coffee combo offers.</p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">New Customers</h3>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm tabular-nums">14%</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">First-time visitors discovering via social or maps.</p>
+              <p class="font-body text-body-sm text-light-on-surface mt-1"><strong>Strategy:</strong> 15% off first-visit welcome coupon.</p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Returning Customers</h3>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm tabular-nums">10%</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Visit 1–2 times per month on weekends.</p>
+              <p class="font-body text-body-sm text-light-on-surface mt-1"><strong>Strategy:</strong> Weekend seasonal menu highlights.</p>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Interested Customers</h3>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm tabular-nums">6%</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Follow social pages and save posts without visiting yet.</p>
+              <p class="font-body text-body-sm text-light-on-surface mt-1"><strong>Strategy:</strong> Limited-time weekend tasting invite.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- VIEW 5: AI OFFER GENERATOR -->
+        <section id="view-offers" class="view-panel hidden flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">AI Promotional Offer Generator</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Margin-aware discount and bundle recommendations that protect your profitability.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <form onsubmit="generateOffer(event)" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Product Name</span>
+                <input id="of-product" type="text" required value="Almond Croissant &amp; Latte" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+              </label>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface">Unit Price ($)</span>
+                  <input id="of-price" type="number" step="0.5" min="1" value="9.50" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md tabular-nums">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface">Profit Margin (%)</span>
+                  <input id="of-margin" type="number" min="5" max="90" value="35" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md tabular-nums">
+                </label>
+              </div>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Target Customer Group</span>
+                <select id="of-segment" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md">
+                  <option>First-Time Customers</option>
+                  <option>Frequent Buyers</option>
+                  <option>Price-Sensitive Customers</option>
+                  <option>Local Office Teams</option>
+                </select>
+              </label>
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_offer</span>
+                <span>Recommend Safe Offer</span>
+              </button>
+            </form>
+
+            <div id="offer-output-card" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h3 id="of-title" class="font-headline text-title-lg text-light-on-surface">Morning Combo Bundle (15% Margin-Safe)</h3>
+                <span id="of-badge" class="px-2.5 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">Profit Protected</span>
+              </div>
+              <p id="of-desc" class="font-body text-body-md text-light-on-surface-variant">Pair Almond Croissant &amp; Latte ($9.50) at a capped 15% bundle discount ($8.08) for First-Time Customers between 7 AM and 10 AM.</p>
+              <p id="of-reason" class="font-body text-body-sm text-light-on-surface bg-light-surface-container-low p-3 rounded border border-light-outline-variant/40"><strong>Why this works:</strong> With a 35% gross margin, capping the discount at 15% preserves a healthy 20% net contribution per order and avoids loss-making promos.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 6: MARKETING ANALYTICS -->
+        <section id="view-analytics" class="view-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Marketing Performance Analytics</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Track reach, clicks, leads, conversions, and estimated sales across platforms.</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Simulated Analytics Data</span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-md">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Clicks (Sim.)</span>
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">3,412</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-md">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Leads (Sim.)</span>
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">418</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-md">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Conversions (Sim.)</span>
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">164</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-md">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Est. Sales (Sim.)</span>
+              <p class="font-headline text-headline-md text-light-primary tabular-nums mt-1">$2,890</p>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface mb-4">Platform Performance Comparison (Simulated)</h3>
+            <div class="h-[280px] relative">
+              <canvas id="analyticsPlatformChart"></canvas>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 7: AI RECOMMENDATIONS -->
+        <section id="view-recommendations" class="view-panel hidden flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">AI Campaign Improvement Recommendations</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Plain-language diagnostics and next steps derived from your campaign metrics.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-2">
+                <span class="self-start px-2.5 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">High Priority</span>
+                <h3 class="font-title text-title-md text-light-on-surface">Low Click-Through on Midday Facebook Posts</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Improvement:</strong> Move budget to Instagram Reels at 4 PM–7 PM.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Benefit:</strong> Projected +22% local profile visits.</p>
+              </div>
+              <button type="button" onclick="showToast(&#39;Recommendation applied to Weekend Matcha campaign.&#39;)" class="w-full py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Apply Improvement</button>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-2">
+                <span class="self-start px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-sm">Medium Priority</span>
+                <h3 class="font-title text-title-md text-light-on-surface">Missing Call-to-Action in WhatsApp Broadcasts</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Improvement:</strong> Add a 1-tap pre-order reply keyword (&#34;BOX&#34;).</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Benefit:</strong> Faster order conversion for repeat buyers.</p>
+              </div>
+              <button type="button" onclick="showToast(&#39;WhatsApp CTA template copied to AI Content Studio.&#39;)" class="w-full py-2 rounded border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-light-surface-container-low">Use Template</button>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-2">
+                <span class="self-start px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Low Priority</span>
+                <h3 class="font-title text-title-md text-light-on-surface">Expand Local Radius Targeting</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Improvement:</strong> Widen targeting from 2 miles to 5 miles for weekend brunch.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Benefit:</strong> Reaches ~1,800 additional weekend shoppers.</p>
+              </div>
+              <button type="button" onclick="showToast(&#39;Radius update saved to Campaign Planner.&#39;)" class="w-full py-2 rounded border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-light-surface-container-low">Update Radius</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- VIEW 8: BUSINESS PROFILE -->
+        <section id="view-profile" class="view-panel hidden flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Business Profile</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Manage your storefront details so MarketMate AI tailors every caption and campaign.</p>
+          </div>
+          <form onsubmit="event.preventDefault(); showToast(&#39;Business profile saved.&#39;);" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm grid grid-cols-1 md:grid-cols-2 gap-gutter-md max-w-4xl">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Business Name</span>
+              <input type="text" value="GreenLeaf Coffee &amp; Bakery" class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Owner Name</span>
+              <input type="text" value="Maya Lin" class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Business Category</span>
+              <select class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+                <option selected>Café &amp; Restaurant</option>
+                <option>Local Retail Shop</option>
+                <option>Clothing &amp; Fashion</option>
+                <option>Beauty &amp; Salon</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Target Location</span>
+              <input type="text" value="South Austin, TX" class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+            </label>
+            <label class="md:col-span-2 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Business Description</span>
+              <textarea rows="3" class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">Neighborhood specialty coffee roastery and artisan sourdough bakery serving fresh pastries, cold brew, and weekend brunch boxes.</textarea>
+            </label>
+            <div class="md:col-span-2 flex justify-end">
+              <button type="submit" class="px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container">Save Profile</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- VIEW 9: PRODUCTS & SERVICES -->
+        <section id="view-products" class="view-panel hidden flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Products &amp; Services</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Add items with prices so AI Studio and Offer Generator can reference them.</p>
+            </div>
+            <button type="button" onclick="addSampleProduct()" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">+ Add Product</button>
+          </div>
+          <div id="products-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Cold Brew Caramel Latte</h3>
+                <span class="font-mono text-mono-md text-light-primary">$5.50</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">18-hour organic cold brew with salted caramel cold foam.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Almond Croissant</h3>
+                <span class="font-mono text-mono-md text-light-primary">$4.25</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Twice-baked laminated pastry filled with almond frangipane.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-light-on-surface">Weekend Brunch Box</h3>
+                <span class="font-mono text-mono-md text-light-primary">$28.00</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">4 pastries, 1 sourdough loaf, and 4 iced lattes for sharing.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 10: SETTINGS, PRICING & COMPETITOR COMPARISON -->
+        <section id="view-settings" class="view-panel hidden flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Subscription Plans &amp; Platform Overview</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Proposed prototype pricing tiers and fair capability comparison for small businesses.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+              <h3 class="font-title text-title-lg text-light-on-surface">Free Plan</h3>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">$0<span class="text-body-sm text-light-on-surface-variant"> / mo (Prototype)</span></p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Basic business profile, limited AI captions, basic campaign ideas &amp; analytics.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-lg text-light-primary">Starter Plan</h3>
+                <span class="px-2 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">Current</span>
+              </div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">$19<span class="text-body-sm text-light-on-surface-variant"> / mo (Prototype)</span></p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">More AI generations, full Campaign Planner, Offer Generator &amp; advanced analytics.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+              <h3 class="font-title text-title-lg text-light-on-surface">Professional Plan</h3>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">$49<span class="text-body-sm text-light-on-surface-variant"> / mo (Prototype)</span></p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Higher AI limits, advanced customer segmentation, detailed analytics &amp; priority insights.</p>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm overflow-x-auto">
+            <h3 class="font-title text-title-lg text-light-on-surface mb-3">Competitor Capability Comparison</h3>
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/60 bg-light-surface-container-low">
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Capability</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-primary">MarketMate AI</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Canva</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Hootsuite</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Mailchimp</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/40 text-body-sm">
+                <tr><td class="px-3 py-2.5 font-medium">AI Content Generation</td><td class="px-3 py-2.5 text-light-primary">Built-in (Captions, Ads)</td><td class="px-3 py-2.5">Magic Write + Visuals</td><td class="px-3 py-2.5">OwlyWriter AI</td><td class="px-3 py-2.5">Email AI Copy</td></tr>
+                <tr><td class="px-3 py-2.5 font-medium">Margin-Safe Offer Engine</td><td class="px-3 py-2.5 text-light-primary">Yes (Dedicated Module)</td><td class="px-3 py-2.5">No</td><td class="px-3 py-2.5">No</td><td class="px-3 py-2.5">Basic Promo Codes</td></tr>
+                <tr><td class="px-3 py-2.5 font-medium">Small-Business Ease of Use</td><td class="px-3 py-2.5 text-light-primary">Guided All-in-One</td><td class="px-3 py-2.5">Design-First</td><td class="px-3 py-2.5">Agency-Oriented</td><td class="px-3 py-2.5">Email-First</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const viewTitles = {
+      'dashboard': 'Dashboard Overview',
+      'profile': 'Business Profile',
+      'products': 'Products & Services',
+      'content-studio': 'AI Content Generation Studio',
+      'campaign-planner': 'AI Marketing Campaign Planner',
+      'segmentation': 'Customer Segmentation',
+      'offers': 'AI Promotional Offer Generator',
+      'analytics': 'Marketing Performance Analytics',
+      'recommendations': 'AI Campaign Recommendations',
+      'settings': 'Settings & Subscription Plans'
+    };
+
+    function toggleSidebar(open) {
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (open) {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    function switchView(viewId) {
+      document.querySelectorAll('.view-panel').forEach(el => {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+      });
+      const target = document.getElementById('view-' + viewId);
+      if (target) {
+        target.classList.remove('hidden');
+        target.classList.add('flex');
+      }
+      document.getElementById('header-title').textContent = viewTitles[viewId] || 'Dashboard';
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        if (btn.dataset.nav === viewId) {
+          btn.classList.add('bg-light-primary-container', 'text-light-on-primary');
+          btn.classList.remove('text-light-on-primary-container');
+        } else {
+          btn.classList.remove('bg-light-primary-container', 'text-light-on-primary');
+          btn.classList.add('text-light-on-primary-container');
+        }
+      });
+
+      if (window.innerWidth < 1024) toggleSidebar(false);
+    }
+
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      document.getElementById('toast-message').textContent = msg;
+      banner.classList.remove('hidden');
+      setTimeout(() => banner.classList.add('hidden'), 3000);
+    }
+
+    function handleLogout() {
+      showToast('Session ended in prototype demo mode. Returning to Dashboard.');
+      switchView('dashboard');
+    }
+
+    function generateAIContent(e) {
+      if (e) e.preventDefault();
+      const prod = document.getElementById('cs-product').value || 'Signature Product';
+      const price = document.getElementById('cs-price').value || '$5.50';
+      const platform = document.getElementById('cs-platform').value;
+      const type = document.getElementById('cs-type').value;
+      const tone = document.getElementById('cs-tone').value;
+      const audience = document.getElementById('cs-audience').value || 'local customers';
+      const out = document.getElementById('cs-output');
+      out.value = `[${platform} · ${type} · ${tone}]\n\nDiscover our ${prod} (${price}) crafted for ${audience}! Freshly prepared at GreenLeaf Coffee & Bakery in South Austin.\n\nTap to pre-order or stop by today before 5 PM.\n\n#GreenLeafBakery #AustinLocal #${prod.replace(/[^a-zA-Z0-9]/g, '')} #SmallBusinessLove`;
+      showToast('Generated new AI content in Demo Mode.');
+    }
+
+    function copyGeneratedContent() {
+      const out = document.getElementById('cs-output');
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(out.value).catch(() => {});
+      }
+      showToast('Content copied to clipboard.');
+    }
+
+    function saveGeneratedContent() {
+      const platform = document.getElementById('cs-platform').value;
+      const prod = document.getElementById('cs-product').value;
+      const list = document.getElementById('saved-content-list');
+      const li = document.createElement('li');
+      li.className = 'p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant/40 flex items-center justify-between gap-2';
+      li.innerHTML = `<span><strong>${platform} ·</strong> ${prod}</span><span class="font-mono text-mono-md text-light-primary">Saved</span>`;
+      list.prepend(li);
+      showToast('Saved to Content Library.');
+    }
+
+    function generateCampaignPlan(e) {
+      e.preventDefault();
+      const prod = document.getElementById('cp-product').value;
+      const obj = document.getElementById('cp-objective').value;
+      const plat = document.getElementById('cp-platform').value;
+      const budget = Number(document.getElementById('cp-budget').value) || 150;
+      const dur = document.getElementById('cp-duration').value;
+      document.getElementById('cp-result-name').textContent = `${prod} — ${obj}`;
+      document.getElementById('cp-result-strategy').textContent = `Run a ${dur} ${plat} campaign focused on ${obj.toLowerCase()} with local geo-targeting and clear call-to-action offers.`;
+      document.getElementById('cp-result-budget').textContent = `$${Math.round(budget * 0.65)} Ads · $${Math.round(budget * 0.35)} Boost`;
+      document.getElementById('cp-result-reach').textContent = `${(budget * 45).toLocaleString()} – ${(budget * 62).toLocaleString()}`;
+      document.getElementById('cp-result-conv').textContent = `${Math.round(budget * 0.55)} – ${Math.round(budget * 0.85)} orders`;
+      showToast('AI Campaign Plan generated.');
+    }
+
+    function saveCampaignPlan() {
+      const name = document.getElementById('cp-result-name').textContent;
+      const plat = document.getElementById('cp-platform').value;
+      const reach = document.getElementById('cp-result-reach').textContent;
+      const tbody = document.getElementById('recent-campaigns-tbody');
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td class="px-gutter-md py-3 text-light-on-surface"><span data-design-text-token="body-md">${name}</span></td><td class="px-gutter-md py-3 text-light-on-surface-variant"><span data-design-text-token="body-md">${plat}</span></td><td class="px-gutter-md py-3"><span class="px-2.5 py-0.5 rounded-full bg-mint-tint text-light-primary font-label text-label-sm">Active</span></td><td class="px-gutter-md py-3 text-right tabular-nums text-light-on-surface"><span data-design-text-token="body-md">${reach}</span></td>`;
+      tbody.prepend(tr);
+      const totalEl = document.getElementById('kpi-total-campaigns');
+      const activeEl = document.getElementById('kpi-active-campaigns');
+      totalEl.textContent = Number(totalEl.textContent) + 1;
+      activeEl.textContent = Number(activeEl.textContent) + 1;
+      showToast('Campaign saved to Dashboard.');
+    }
+
+    function generateOffer(e) {
+      e.preventDefault();
+      const prod = document.getElementById('of-product').value;
+      const price = Number(document.getElementById('of-price').value) || 9.5;
+      const margin = Number(document.getElementById('of-margin').value) || 35;
+      const seg = document.getElementById('of-segment').value;
+      const safeDiscount = Math.max(5, Math.min(25, Math.floor(margin * 0.45)));
+      const newPrice = (price * (1 - safeDiscount / 100)).toFixed(2);
+      document.getElementById('of-title').textContent = `${seg} ${safeDiscount}% Safe Offer`;
+      document.getElementById('of-desc').textContent = `Offer ${prod} ($${price.toFixed(2)}) at $${newPrice} (${safeDiscount}% off) exclusively for ${seg}.`;
+      document.getElementById('of-reason').innerHTML = `<strong>Why this works:</strong> With a ${margin}% profit margin, capping the discount at ${safeDiscount}% leaves a ${margin - safeDiscount}% net buffer and prevents a loss.`;
+      showToast('Margin-safe promotional offer generated.');
+    }
+
+    function addSampleProduct() {
+      const grid = document.getElementById('products-grid');
+      const card = document.createElement('div');
+      card.className = 'bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-2';
+      card.innerHTML = `<div class="flex items-center justify-between"><h3 class="font-title text-title-md text-light-on-surface">Iced Ceremonial Matcha</h3><span class="font-mono text-mono-md text-light-primary">$6.00</span></div><p class="font-body text-body-sm text-light-on-surface-variant">Stone-ground Uji matcha whisked over oat milk.</p>`;
+      grid.appendChild(card);
+      showToast('Added Iced Ceremonial Matcha to catalog.');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (typeof Chart === 'undefined') return;
+
+      new Chart(document.getElementById('dashboardPerfChart'), {
+        type: 'line',
+        data: {
+          labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+          datasets: [
+            { label: 'Simulated Reach', data: [4200, 5100, 4800, 6200, 8900, 10400, 9320], borderColor: '#003527', backgroundColor: 'rgba(0, 53, 39, 0.08)', fill: true, tension: 0.35 },
+            { label: 'Simulated Clicks', data: [210, 260, 245, 330, 510, 620, 540], borderColor: '#34D399', backgroundColor: 'transparent', tension: 0.35 }
+          ]
+        },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } } }
+      });
+
+      new Chart(document.getElementById('dashboardSegmentChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Frequent', 'Local', 'Price-Sensitive', 'New', 'Returning'],
+          datasets: [{ data: [28, 24, 18, 14, 16], backgroundColor: ['#003527', '#34D399', '#4C6359', '#95D3BA', '#DBE5DE'] }]
+        },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } } }
+      });
+
+      new Chart(document.getElementById('analyticsPlatformChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Instagram', 'WhatsApp', 'Facebook', 'Google Business'],
+          datasets: [
+            { label: 'Simulated Reach', data: [22400, 9800, 11200, 5520], backgroundColor: '#003527', borderRadius: 6 },
+            { label: 'Simulated Conversions', data: [84, 46, 22, 12], backgroundColor: '#34D399', borderRadius: 6 }
+          ]
+        },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } } }
+      });
+    });
+  </script>
+
+
+</body></html>
